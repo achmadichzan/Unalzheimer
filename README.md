@@ -31,6 +31,10 @@ Aplikasi mencatat level tertinggi pengguna.
 - Efek suara dan getar (on/off)  
 - Animasi flip dan konfetti untuk selebrasi
 
+## 📱 Demo Aplikasi
+
+https://github.com/user-attachments/assets/4918cbb8-cdf6-4800-8bad-969a908fa645
+
 ---
 
 ## Teknologi yang Digunakan
