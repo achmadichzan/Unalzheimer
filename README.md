@@ -98,4 +98,4 @@ com.achmadichzan.unalzheimer/
 
 ---
 
-**Dikembangkan dengan ❤️ oleh Achmad Ichzan.**
+**Dikembangkan oleh Achmad Ichzan.**
